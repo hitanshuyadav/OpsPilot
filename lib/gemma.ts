@@ -1,6 +1,6 @@
 import { GoogleGenAI } from '@google/genai';
 
-export const DEFAULT_GEMMA_MODEL = 'gemma-2-27b-it';
+export const DEFAULT_GEMMA_MODEL = 'gemma-4-26b-a4b-it';
 
 export function getGemmaClient() {
   const apiKey = process.env.GOOGLE_API_KEY;
